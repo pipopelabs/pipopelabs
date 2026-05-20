@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="pipopelabs banner">
+</p>
+
 <!-- HEADER -->
 <div align="center">
 
