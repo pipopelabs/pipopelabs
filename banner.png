@@ -1,0 +1,78 @@
+<svg width="100%" viewBox="0 0 690 290" role="img" xmlns="http://www.w3.org/2000/svg" style="">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">pipopelabs — banner</title>
+  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Banner de GitHub para pipopelabs, colectivo de ciberseguridad de Puebla México</desc>
+
+  <defs>
+    <!-- grid pattern -->
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="0.5"/>
+    </pattern>
+    <!-- noise dots -->
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="rgba(255,255,255,0.04)"/>
+    </pattern>
+  <mask id="imagine-text-gaps-kqng2v" maskUnits="userSpaceOnUse"><rect x="0" y="0" width="690" height="290" fill="white"/><rect x="81.953125" y="113" width="516.27734375" height="103" fill="black" rx="2"/><rect x="48" y="64" width="225.25" height="75" fill="black" rx="2"/><rect x="48" y="129" width="152.828125" height="75" fill="black" rx="2"/><rect x="414" y="82" width="208.03125" height="15" fill="black" rx="2"/><rect x="414" y="107" width="93.828125" height="19" fill="black" rx="2"/><rect x="414" y="125" width="125.03125" height="19" fill="black" rx="2"/><rect x="414" y="143" width="187.4375" height="19" fill="black" rx="2"/><rect x="432.3984375" y="179" width="27.203125" height="14" fill="black" rx="2"/><rect x="484.796875" y="179" width="46.40625" height="14" fill="black" rx="2"/><rect x="549.3984375" y="179" width="27.203125" height="14" fill="black" rx="2"/><rect x="598.3984375" y="179" width="27.203125" height="14" fill="black" rx="2"/><rect x="48" y="224" width="300.546875" height="15" fill="black" rx="2"/><rect x="521.375" y="259" width="111.2158203125" height="14" fill="black" rx="2"/></mask></defs>
+
+  <!-- BG dark -->
+  <rect width="680" height="280" fill="#07070b" style="fill:rgb(7, 7, 11);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <rect width="680" height="280" fill="url(#grid)" style="stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <rect width="680" height="280" fill="url(#dots)" style="stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- accent lines top -->
+  <line x1="0" y1="0" x2="680" y2="0" stroke="#dc3a2e" stroke-width="2" style="fill:rgb(0, 0, 0);stroke:rgb(220, 58, 46);color:rgb(255, 255, 255);stroke-width:2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- corner bracket TL -->
+  <path d="M 28 52 L 28 28 L 52 28" fill="none" stroke="#dc3a2e" stroke-width="1.5" stroke-linecap="round" style="fill:none;stroke:rgb(220, 58, 46);color:rgb(255, 255, 255);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <!-- corner bracket BR -->
+  <path d="M 628 228 L 628 252 L 604 252" fill="none" stroke="#dc3a2e" stroke-width="1.5" stroke-linecap="round" style="fill:none;stroke:rgb(220, 58, 46);color:rgb(255, 255, 255);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- BIG ghost text pipopelabs -->
+  <text x="340" y="188" text-anchor="middle" font-family="'Courier New',monospace" font-weight="700" font-size="88" letter-spacing="-2" fill="rgba(255,255,255,0.032)" style="fill:rgba(255, 255, 255, 0.03);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:88px;font-weight:700;text-anchor:middle;dominant-baseline:auto">PIPOPELABS</text>
+
+  <!-- MAIN TITLE — stacked, bold, left aligned -->
+  <text x="52" y="118" font-family="'Courier New',monospace" font-weight="700" font-size="62" letter-spacing="-1" fill="#eae7df" style="fill:rgb(234, 231, 223);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:62px;font-weight:700;text-anchor:start;dominant-baseline:auto">pipope</text>
+
+  <text x="52" y="183" font-family="'Courier New',monospace" font-weight="700" font-size="62" letter-spacing="-1" fill="#dc3a2e" style="fill:rgb(220, 58, 46);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:62px;font-weight:700;text-anchor:start;dominant-baseline:auto">labs</text>
+
+  <!-- right side — descriptor block -->
+  <!-- separator vertical line -->
+  <line x1="400" y1="68" x2="400" y2="218" stroke="rgba(255,255,255,0.08)" stroke-width="0.5" mask="url(#imagine-text-gaps-kqng2v)" style="fill:rgb(0, 0, 0);stroke:rgba(255, 255, 255, 0.08);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- descriptor lines -->
+  <text x="418" y="92" font-family="'Courier New',monospace" font-size="10" letter-spacing="2" fill="rgba(220,58,46,0.7)" style="fill:rgba(220, 58, 46, 0.7);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">// lab hobby · puebla, mx</text>
+
+  <text x="418" y="120" font-family="'Courier New',monospace" font-weight="700" font-size="13" fill="rgba(255,255,255,0.75)" style="fill:rgba(255, 255, 255, 0.75);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:13px;font-weight:700;text-anchor:start;dominant-baseline:auto">abrir APKs.</text>
+  <text x="418" y="138" font-family="'Courier New',monospace" font-weight="700" font-size="13" fill="rgba(255,255,255,0.75)" style="fill:rgba(255, 255, 255, 0.75);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:13px;font-weight:700;text-anchor:start;dominant-baseline:auto">tirar del hilo.</text>
+  <text x="418" y="156" font-family="'Courier New',monospace" font-weight="700" font-size="13" fill="rgba(255,255,255,0.75)" style="fill:rgba(255, 255, 255, 0.75);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:13px;font-weight:700;text-anchor:start;dominant-baseline:auto">documentar el desorden.</text>
+
+  <!-- mini tag pills -->
+  <!-- pill 1: web -->
+  <rect x="418" y="175" width="56" height="18" rx="2" fill="rgba(220,58,46,0.12)" stroke="rgba(220,58,46,0.3)" stroke-width="0.5" style="fill:rgba(220, 58, 46, 0.12);stroke:rgba(220, 58, 46, 0.3);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <text x="446" y="188" text-anchor="middle" font-family="'Courier New',monospace" font-size="9" letter-spacing="1" fill="rgba(220,58,46,0.85)" style="fill:rgba(220, 58, 46, 0.85);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto">web</text>
+
+  <!-- pill 2: mobile -->
+  <rect x="480" y="175" width="56" height="18" rx="2" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" stroke-width="0.5" style="fill:rgba(255, 255, 255, 0.04);stroke:rgba(255, 255, 255, 0.1);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <text x="508" y="188" text-anchor="middle" font-family="'Courier New',monospace" font-size="9" letter-spacing="1" fill="rgba(255,255,255,0.35)" style="fill:rgba(255, 255, 255, 0.35);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto">mobile</text>
+
+  <!-- pill 3: ctf -->
+  <rect x="541" y="175" width="44" height="18" rx="2" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" stroke-width="0.5" style="fill:rgba(255, 255, 255, 0.04);stroke:rgba(255, 255, 255, 0.1);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <text x="563" y="188" text-anchor="middle" font-family="'Courier New',monospace" font-size="9" letter-spacing="1" fill="rgba(255,255,255,0.35)" style="fill:rgba(255, 255, 255, 0.35);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto">ctf</text>
+
+  <!-- pill 4: rev -->
+  <rect x="590" y="175" width="44" height="18" rx="2" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" stroke-width="0.5" style="fill:rgba(255, 255, 255, 0.04);stroke:rgba(255, 255, 255, 0.1);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <text x="612" y="188" text-anchor="middle" font-family="'Courier New',monospace" font-size="9" letter-spacing="1" fill="rgba(255,255,255,0.35)" style="fill:rgba(255, 255, 255, 0.35);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto">rev</text>
+
+  <!-- bottom line frase -->
+  <line x1="52" y1="214" x2="380" y2="214" stroke="rgba(255,255,255,0.06)" stroke-width="0.5" mask="url(#imagine-text-gaps-kqng2v)" style="fill:rgb(0, 0, 0);stroke:rgba(255, 255, 255, 0.06);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <text x="52" y="234" font-family="'Courier New',monospace" font-size="10" letter-spacing="1.5" fill="rgba(255,255,255,0.2)" style="fill:rgba(255, 255, 255, 0.2);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">todo empezó con un APK y una mala idea.</text>
+
+  <!-- decorative glitch lines left of "labs" -->
+  <line x1="52" y1="192" x2="115" y2="192" stroke="rgba(220,58,46,0.18)" stroke-width="0.5" mask="url(#imagine-text-gaps-kqng2v)" style="fill:rgb(0, 0, 0);stroke:rgba(220, 58, 46, 0.18);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <line x1="52" y1="196" x2="90" y2="196" stroke="rgba(220,58,46,0.08)" stroke-width="0.5" mask="url(#imagine-text-gaps-kqng2v)" style="fill:rgb(0, 0, 0);stroke:rgba(220, 58, 46, 0.08);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- small coordinate -->
+  <text x="628" y="268" text-anchor="end" font-family="'Courier New',monospace" font-size="9" fill="rgba(255,255,255,0.1)" style="fill:rgba(255, 255, 255, 0.1);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:9px;font-weight:400;text-anchor:end;dominant-baseline:auto">19.0414°N 98.2063°W</text>
+
+  <!-- accent bottom line -->
+  <line x1="0" y1="279" x2="680" y2="279" stroke="rgba(220,58,46,0.2)" stroke-width="0.5" style="fill:rgb(0, 0, 0);stroke:rgba(220, 58, 46, 0.2);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+</svg>
